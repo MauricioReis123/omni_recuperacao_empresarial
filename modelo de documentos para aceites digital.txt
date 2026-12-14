@@ -1,0 +1,34 @@
+
+Documentos de modelo de restruturação empresarial-versão Tradicional:
+Documento para empresa em crise que busca uma reestruturação poder assinar (Contrato de BPO e Software):
+ - O presente instrumento tem por objeto o licenciamento de uso da plataforma digital de diagnóstico e reestruturação empresarial, bem como a prestação de serviços de gerenciamento, facilitação administrativa e alocação de especialistas credenciados (parceiros homologados com registro profissional ativo) para a regularização documental, fiscal e jurídica da CONTRATANTE.
+  - Pela prestação integrada dos serviços tecnológicos, diagnóstico de crise e coordenação de suporte, a CONTRATANTE pagará à CONTRATADA o valor global de R$ 12.000,00 (doze mil reais), quitados por meio de pagamento instantâneo (Pix) ou transferência bancária diretamente para a conta da CONTRATADA no ato da formalização deste instrumento.
+  - A execução de atos privativos de profissões regulamentadas (tais como advocacia e contabilidade) será realizada por profissionais liberais parceiros devidamente credenciados na rede da CONTRATADA, mediante emissão de procuração própria e específica fornecida pelo ecossistema. A CONTRATADA atua estritamente como controladora do fluxo tecnológico, centralizadora de pagamentos e gestora administrativa do projeto, não assumindo responsabilidade direta por decisões judiciais ou administrativas autônomas dos órgãos competentes.
+  - O aceite eletrônico deste instrumento por meio de token, biometria facial, clique de confirmação ou assinatura digital no aplicativo da CONTRATADA confere validade jurídica plena, irrevogável e irretratável para todos os fins de direito, em conformidade com a legislação vigente.
+Assinado digitalmente por: [Nome do Sócio da Empresa]
+
+CPF do Sócio: [000.111.222-33]
+CNPJ da Empresa: [12.345.678/0001-90]
+Hash de Rastreabilidade / IP: (Código gerado automaticamente pelo sistema de assinatura para provar que ele clicou e assinou naquele exato segundo).
+
+
+
+Documento para o profissional liberal ou instituição que for prestar solução poder assinar (com Termo B2B Anti-Bypass):
+ - O presente instrumento tem por objeto o credenciamento do PROFISSIONAL na rede tecnológica da CONTRATANTE para a execução de serviços técnicos especializados de natureza jurídica, fiscal ou administrativa (vinculados à Ordem de Serviço gerada no sistema), em favor de clientes finais captados, qualificados e gerenciados exclusivamente pela plataforma digital da CONTRATANTE.
+  - Como remuneração pela execução técnica dos atos previstos na Ordem de Serviço, o PROFISSIONAL receberá o valor fixo de repasse de R$ 7.000,00 (sete mil reais) (fatia correspondente do pacote global contratado pelo cliente final). O referido pagamento será liberado e transferido pela CONTRATANTE para a conta bancária do PROFISSIONAL estritamente após a conclusão e o upload dos comprovantes de execução da demanda no painel do software.
+   - O PROFISSIONAL compromete-se a manter estrito sigilo sobre os dados do cliente final obtidos por meio da plataforma. Fica expressamente vedada a realização de contato comercial direto, atendimento à margem do sistema ou captação futura do mesmo cliente pela via particular, sob pena de rescisão imediata do credenciamento, descredenciamento definitivo da rede e aplicação de multa contratual não compensatória no valor de R$ 50.000,00 (cinquenta mil reais), sem prejuízo de perdas e danos.
+ - O presente instrumento configura mero credenciamento de parceria comercial e tecnológica B2B, não gerando qualquer vínculo empregatício, societário ou de subordinação entre o PROFISSIONAL e a CONTRATANTE. O PROFISSIONAL assume integral responsabilidade civil, ética e profissional perante os órgãos competentes (OAB/CRC) e perante o cliente final pelos prazos, atos processuais e diligências executadas.
+ O aceite deste instrumento por meio de clique de confirmação, token ou assinatura digital no painel de parceiros da CONTRATANTE confere validade jurídica plena para todos os fins legais.
+ 
+Aceito e assinado por: [Nome do Advogado / Contador]
+Registro Profissional: [OAB/SP nº 998.877 ou CRC/SP nº 123.456]
+Data e Hora do Aceite: (Registrado automaticamente pelo sistema no momento em que ele clicou em "Aceitar OS").
+
+
+/////////////////////////////////////
+Documentos de modelo de restruturação empresarial-versão Andróid:
+Documento para empresa em crise que busca uma reestruturação poder assinar (Contrato de BPO e Software):
+'A CONTRATANTE contrata os serviços de tecnologia, diagnóstico e alocação de especialistas credenciados da Restruct Pro. O valor global do pacote é quitado junto à plataforma, que centralizará a gestão até a solução integral do caso.',
+
+Documento para o profissional liberal ou instituição que for prestar solução poder assinar (com Termo B2B Anti-Bypass):
+'O profissional compromete-se a executar as Ordens de Serviço encaminhadas pela plataforma. Fica terminantemente proibido o atendimento direto ou a negociação à margem do sistema com clientes originados pela tecnologia, sob pena de multa não compensatória de R$ 50.000,00.',

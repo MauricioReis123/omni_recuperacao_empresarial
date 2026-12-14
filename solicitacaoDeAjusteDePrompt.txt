@@ -1,0 +1,338 @@
+Cara, preciso que vc ajuste o texto de prompt a seguir trocando as lógicas de petição que ao invés de ser o pedido de criação de um APP de live para que seja voltado para a criação de um poderosíssimo APP de recuperação e restruturação empresarial de forma que empresas com qualquer tipo de crise ou com qualquer tipo de problema de aspecto documental, tributário, financeiro, etc... possam se cadastrar no meu APP de recuperação e restruturação empresarial na linguagem dart para poder buscar uma solução perfeita com o que a empresa em crise solicitar e de forma que meu APP vai coletar os cadastros e receber antes por cada serviço de solução a ser prestado e posteriormente estar repassando o cadastro com os dados de cada caso para profissionais liberais que poderão estar prestando a respectiva solução(profissionais como advogados, contadores, despachantes, etc...) e também com instituições que poderão prestar a respectiva solucção(como cartórios, escritórios de contabilidades, financeiras, etc..), mas de forma que a intermediação com profissionais liberais e instituições para as prestações das soluções dos problemas das empresas em crise sejam tratados de forma totalmente blindada, distinta e separada (para que qualquer profissional liberal e instituições que irão prestar as respectivas soluções não saberem antes para evitar atravessamentos) e irei tratar de repassar cada caso para os profissionais lberaris e instituições através de um outro APP para cadastramento de profissionais liberais e instituições que estarei desenvolvendo no futuro no seguimento no seguimento de prestações de serviços no estilo do APP GetNinjas com um valor abaixo para mim ter um lucro (e levando em conta que eu sou apenas o dono do APP de recuperação / restruturação empresarial a ser criado e não tenho nenhuma aptidão legal profissional e nem institucional para a prestação da solução de cada problema que empresas em crises cadastrarem no meu APP a ser criado e assim meu APP será apenas um intermediador por meio de aceites digitais tanto com a empresa em crise que buscará a solução no meu APP de recuperação e restruturação empresarial a ser criado e quanto com os profissionais liberais e instituições que irão prestar a solução e precisarei estar recebendo antes o valor cobrado por cada caso cadastrado pela empresa em crise que buscar solução por meio de API do mercado pago e depois que eu receber o valor cobrado do respectivo caso meu APP precisará estar tratando de forma totalmente separada, blindada e distinta de encaminhar cada caso que for cadastrado para que depois que eu receber para aí ser encaminhando para o respectivo profissional liberal ou instituições que irão prestar a respectiva solução de cada caso que for cadastrado em banco de dados SQL no meu APP de recuperação e restruturação empresarial mas o encaminhamento de cada caso em SQL  será enviado com outro APP estilo do APP GetNinjas que irei criar logo em breve assim que eu criar o APP de recuperação e restruturação empresarial).
+
+E segue também os aceites para blindar todos os casos tratados no cenário que te expliquei acima sendo o caso da empresa que irá contratar a solução no meu APP de recuperação e restruturação empresarial a ser criado e também para os profissionais liberais e instituições que irão prestar a respectiva solução de cada caso que for cadastrado / contratado no meu APP de recuperação e restruturação empresarial, mas qualquer motor e aceite que for referentes a profissionais liberais e instituições que irão prestar soluções não precisa ser nada tratado no desenvolvimento do APP de recuperação e restruturação empresarial do qual iremos ajustar o prompt a seguir pois eles serão tratados no APP estilo do APP GetNinjas que irei criar posteriormente.
+
+Segue os aceites:
+
+Documento para empresa em crise que busca uma reestruturação poder assinar (Contrato de BPO e Software):
+
+ - O presente instrumento tem por objeto o licenciamento de uso da plataforma digital de diagnóstico e reestruturação empresarial, bem como a prestação de serviços de gerenciamento, facilitação administrativa e alocação de especialistas credenciados (parceiros homologados com registro profissional ativo) para a regularização documental, fiscal e jurídica da CONTRATANTE.
+  - Pela prestação integrada dos serviços tecnológicos, diagnóstico de crise e coordenação de suporte, a CONTRATANTE pagará à CONTRATADA o valor global de R$ 12.000,00 (doze mil reais), quitados por meio de pagamento instantâneo (Pix) ou transferência bancária diretamente para a conta da CONTRATADA no ato da formalização deste instrumento.
+  - A execução de atos privativos de profissões regulamentadas (tais como advocacia e contabilidade) será realizada por profissionais liberais parceiros devidamente credenciados na rede da CONTRATADA, mediante emissão de procuração própria e específica fornecida pelo ecossistema. A CONTRATADA atua estritamente como controladora do fluxo tecnológico, centralizadora de pagamentos e gestora administrativa do projeto, não assumindo responsabilidade direta por decisões judiciais ou administrativas autônomas dos órgãos competentes.
+  - O aceite eletrônico deste instrumento por meio de token, biometria facial, clique de confirmação ou assinatura digital no aplicativo da CONTRATADA confere validade jurídica plena, irrevogável e irretratável para todos os fins de direito, em conformidade com a legislação vigente.
+Assinado digitalmente por: [Nome do Sócio da Empresa].
+
+OBS: os termos de aceite para empresas que buscam solução precisa seguir com:
+Campo para CPF do Sócio.
+Campo para CNPJ da Empresa.
+Hash de Rastreabilidade / IP: (Código gerado automaticamente pelo sistema de assinatura para provar que ele clicou e assinou naquele exato segundo).
+
+
+
+Documento para o profissional liberal ou instituição que for prestar solução poder assinar (com Termo B2B Anti-Bypass e do qual será tratado com outro APP estilo do APP GetNinjas que irei criar posterioemente em breve):
+ - O presente instrumento tem por objeto o credenciamento do PROFISSIONAL na rede tecnológica da CONTRATANTE para a execução de serviços técnicos especializados de natureza jurídica, fiscal ou administrativa (vinculados à Ordem de Serviço gerada no sistema), em favor de clientes finais captados, qualificados e gerenciados exclusivamente pela plataforma digital da CONTRATANTE.
+  - Como remuneração pela execução técnica dos atos previstos na Ordem de Serviço, o PROFISSIONAL receberá o valor fixo de repasse de R$ 7.000,00 (sete mil reais) (fatia correspondente do pacote global contratado pelo cliente final). O referido pagamento será liberado e transferido pela CONTRATANTE para a conta bancária do PROFISSIONAL estritamente após a conclusão e o upload dos comprovantes de execução da demanda no painel do software.
+   - O PROFISSIONAL compromete-se a manter estrito sigilo sobre os dados do cliente final obtidos por meio da plataforma. Fica expressamente vedada a realização de contato comercial direto, atendimento à margem do sistema ou captação futura do mesmo cliente pela via particular, sob pena de rescisão imediata do credenciamento, descredenciamento definitivo da rede e aplicação de multa contratual não compensatória no valor de R$ 50.000,00 (cinquenta mil reais), sem prejuízo de perdas e danos.
+ - O presente instrumento configura mero credenciamento de parceria comercial e tecnológica B2B, não gerando qualquer vínculo empregatício, societário ou de subordinação entre o PROFISSIONAL e a CONTRATANTE. O PROFISSIONAL assume integral responsabilidade civil, ética e profissional perante os órgãos competentes (OAB/CRC) e perante o cliente final pelos prazos, atos processuais e diligências executadas.
+ O aceite deste instrumento por meio de clique de confirmação, token ou assinatura digital no painel de parceiros da CONTRATANTE confere validade jurídica plena para todos os fins legais.
+
+OBS: os termos de aceite para profissional liberal / instiruição que irá prestar solução precisa seguir com: 
+Elemento para aceito e assinado por: [Ex: Nome do Advogado / Contador]
+Campo para registro Profissional: [Ex: OAB/SP nº 998.877 ou CRC/SP nº 123.456]
+Elemento com data e Hora do Aceite: (Registrado automaticamente pelo sistema no momento em que ele clicou em "Aceitar OS").
+Hash de Rastreabilidade / IP: (Código gerado automaticamente pelo sistema de assinatura para provar que ele clicou e assinou naquele exato segundo).
+
+E agora segue o texto geral de prompt para ajuste para que seja voltado para o desenvolvimento de APP de recuperação e restruturação empresarial conforme tudo que discriminei acima:
+
+[INSTRUÇÃO CRÍTICA DE PROTOCOLO E EXECUÇÃO - LEIA ANTES DE PROCESSAR]:
+Você está iniciando o recebimento de um prompt de projeto complexo e modular. 
+Nesta PRIMEIRA MENSAGEM, você NÃO DEVE gerar códigos, trechos longos ou implementações. 
+
+A sua tarefa atual é estritamente:
+1. Analisar, absorver e mapear toda a estrutura global do sistema, o fluxo, os requisitos de design (Neon Luxuoso), a arquitetura de segurança (backend PHP/AJAX Router) e as etapas descritas abaixo.
+2. Confirmar explicitamente que compreendeu perfeitamente o escopo geral, a arquitetura de ferramentas (lib/tools), as dependências e o modelo de comunicação entre Flutter e PHP.
+3. Ficar em total PRONTIDÃO, aguardando que eu envie os próximos comandos e módulos por partes para, aí sim, executar cada um deles com base no contexto global que você mapeou agora.
+
+Responda apenas confirmando que entendeu o mapeamento global e que está pronto para receber os módulos por partes.
+
+---
+
+[INÍCIO DO PROMPT COMPLETO DO PROJETO]:
+"Olá! Preciso que você desenvolva a estrutura completa e profissional de um aplicativo revolucionário de STREAMING E TRANSMISSÕES AO VIVO voltado para YOUTUBERS E STREAMERS PROFISSIONAIS (visando superar plataformas como Prism Live Studio, Restream, OBS mobile e Twitch), integrado nativamente à API Oficial do YouTube (YouTube Live Streaming API, YouTube Data API v3) e com recursos inéditos de Inteligência Artificial avançada, automação de conteúdo, crescimento acelerado de canal e monetização instantânea.
+
+DIRETRIZ DE DESIGN VISUAL (NEON LUXUOSO & HIGH CONTRAST):
+- Detalhes menores, botões de ação principal, ícones de destaque, bordas de status "AO VIVO", marcas de emoção na timeline, metas dinâmicas de likes e animações de gifts devem utilizar a cor NEON CIANO luminosa: #00ffcc.
+- Superfícies maiores (cards de lives, overlays, chats unificados, fundos de bottom sheets e menus) devem utilizar cores escuras e levemente transparentes (cinza muito escuro, preto absoluto e tons profundos) para proporcionar um ambiente de alto padrão, luxuoso e imersivo (Dark Mode Premium).
+
+SEGURANÇA DE DADOS E ARQUITETURA DE SERVIÇOS (PHP ROUTER / BACKEND LOCAL, CRIAÇÃO DE FUNÇÕES PHP QUE FICAR NO ARQUIVO C:\laragon\www\servshop\wp-content\plugins\omni-multidropshipping-core\includes\integrations\omni-universal-backend-pro.php PARA BACKEND SEGURO):
+- O aplicativo comunica-se com um ambiente PHP local / Laragon ou em Produção (Exemplo: domain + '/servshop/wp-admin/admin-ajax.php?action=$ajaxActionValue') através de um AJAX Router seguro, conforme tratado na classe OmniBackendUniversal.executar do arquivo backends_service.dart incluso abaixo neste prompt, garantido que dados sensíveis e privativos em geral como dados de sql privativos, motores confindenciais de inteligência, chaves sensíveis, credenciais de OAuth2 do YouTube, tokens de IA e credenciais críticas fiquem protegidos no backend e nunca expostos no código cliente do Flutter.
+- O Firebase Realtime Database utiliza as credenciais de produção fornecidas abaixo, inicializadas de forma segura para gerenciar Chat Unificado, Live Pix em Tempo Real, Reactions, Alertas de Doação e Metas em Tempo Real de Likes/Inscrições.
+
+IMPORTANTE: O desenvolvimento será feito por etapas (módulos) para garantir código completo, profissional e de alta qualidade, sem truncar nem omitir detalhes.
+
+================================================================================
+ETAPA 1: ARQUITETURA DE FERRAMENTAS COMPARTILHADAS (LIB/TOOLS) E PUBLSPEC
+================================================================================
+Para esta PRIMEIRA ETAPA, gere o código completo dos arquivos da pasta "lib/tools/" e o arquivo "pubspec.yaml", incluindo os novos serviços de integração com o ecossistema do YouTube:
+
+1. C:\projetosFluter\streamerApp01\lib\tools\youtube_api_service.dart (NOVO - INTEGRAÇÃO OFICIAL YOUTUBE):
+   - Gerenciamento de autenticação OAuth2 com a conta Google/YouTube do criador.
+   - Criação automática de transmissões ao vivo (Broadcasts), configuração de streams (Streams) e vinculação (Bind) via YouTube Live Streaming API.
+   - Recuperação em tempo real de métricas do canal (Inscritos, Visualizações, Likes, Super Chat e Super Stickers).
+   - Coleta e envio de mensagens para o chat ao vivo oficial do YouTube (LiveChatMessages).
+
+2. C:\projetosFluter\expressLive01\lib\tools\media_player_service.dart:
+   - Player de vídeo HLS/WebRTC avançado com suporte a Picture-in-Picture (PiP), controle de latência ultra-baixa, suporte a exibição de vídeos curtos no formato vertical (Shorts/Reels) e integração com a barra de progresso multicor interativa por IA.
+
+3. C:\projetosFluter\expressLive01\lib\tools\mercadopago_service.dart (Base segura via PHP Router para Live Pix e Subs):
+   - Comunicação via AJAX Router com elo PHP local para geração instantânea de Live Pix com Webhook e leitura automatizada de mensagens de doadores na tela.
+
+4. C:\projetosFluter\expressLive01\lib\tools\ai_audio_vision_service.dart (SUPER FERRAMENTAL DE IA):
+   - Mapeamento Emocional por Visão Computacional / Análise de Tom para categorizar emoções em tempo real e gerar a timeline colorida.
+   - Motor de Isolamento Sonoro por IA: Filtro inteligente para supressão/eliminação de músicas com direitos autorais em segundo plano (evitando strikes automáticos do Content ID do YouTube) e cancelamento ativo de ruídos.
+   - Motor de Realidade Virtual e Troca de Cenário (Virtual Background / Chroma Key por IA): Substituição instantânea do fundo real do criador por cenários em 4K ou imagens customizadas em tempo real.
+   - Motor de Geração Sintética de Vídeo por IA (Avatar / Deep-Generation): Capacidade de gerar quadros de vídeo sintéticos por IA nos dias em que o criador estiver indisponível.
+   - Motor de Auto-Clipper & Vídeos Curtos Autônomos (Shorts/Reels Generator):
+     a) Extração inteligente dos trechos de maior pico de retenção/emoção em transmissões longas do YouTube para corte, enquadramento vertical e legendas automáticas estilo neon.
+     b) Módulo Zero-Touch para criação de Shorts 100% automatizados por IA para publicação direta no canal do YouTube.
+
+5. C:\projetosFluter\expressLive01\lib\tools\firebase_service.dart:
+   - Gerenciamento do Firebase Realtime Database integrado com as credenciais seguras de produção:
+     - apiKey: "AIzaSyDmIkOE4qM-djOhha2_PoIaVGTPo08VYpdae"
+     - databaseURL: "https://catalogo-dropshipping-b9546-default-rtdb.firebaseio.com"
+   - Funções para gravação do chat unificado, disparos do Live Pix, contadores de espectadores e sincronia de metas virais.
+   
+6. C:\projetosFluter\expressLive01\lib\tools\formularios_service.dart (Componentes com identidade visual Neon Ciano).
+7. C:\projetosFluter\expressLive01\lib\tools\translate_service.dart (Tradução automática de chat multilíngue).
+8. C:\projetosFluter\expressLive01\lib\tools\updates_service.dart (Google Play In-App Updates).
+9. C:\projetosFluter\expressLive01\lib\tools\backends_service.dart (Comunicação segura via com backend AJAX Router com o PHP local).
+10. C:\projetosFluter\expressLive01\lib\tools\sql_service.dart (Camada unificada SQL / SQLite / Laragon) e do qual possui o código fonte a seguir com motores genéricos para vc importar funcionalidades de tratamentos com banco de dados SQL do aplicativo de streamer a ser criado:
+import 'dart:io';
+import 'package:path/path.dart' as p;
+
+/// Ferramenta SQL Genérica, Híbrida e Universal (Esqueleto / Manivela)
+/// Serve para manipular qualquer arquivo SQL/Database em qualquer diretório,
+/// cobrindo 100% de qualquer cenário ou funcionalidade do mundo SQL.
+class SqlService {
+  // Diretório base padrão, mas que pode ser alterado ou ignorado se necessário
+  final String diretorioBasePadrao;
+
+  SqlService({this.diretorioBasePadrao = r'C:\www\sqldata'});
+
+  /// Garante que o diretório informado existe
+  void _garantirDiretorio(String caminhoDir) {
+    final dir = Directory(caminhoDir);
+    if (!dir.existsSync()) {
+      dir.createSync(recursive: true);
+      print('Diretório criado com sucesso: $caminhoDir');
+    }
+  }
+
+  /// 1. Cria um arquivo SQL vazio ou com um conteúdo inicial personalizado
+  void criarArquivoSql({
+    required String nomeArquivo,
+    String? conteudoInicial,
+    String? diretorioPersonalizado,
+  }) {
+    final dirFinal = diretorioPersonalizado ?? diretorioBasePadrao;
+    _garantirDiretorio(dirFinal);
+    
+    final caminhoCompleto = p.join(dirFinal, nomeArquivo);
+    final arquivo = File(caminhoCompleto);
+
+    final conteudo = conteudoInicial ?? '''
+-- ==========================================================
+-- ARQUIVO SQL GERADO GENERICAMENTE: $nomeArquivo
+-- ==========================================================
+''';
+
+    arquivo.writeAsStringSync(conteudo);
+    print('Arquivo SQL criado com sucesso em: $caminhoCompleto');
+  }
+
+  /// 2. Adiciona (Append) qualquer comando SQL de forma genérica a um arquivo
+  void adicionarComandoSql({
+    required String nomeArquivo,
+    required String comandoSql,
+    String? tituloSecao,
+    String? diretorioPersonalizado,
+  }) {
+    final dirFinal = diretorioPersonalizado ?? diretorioBasePadrao;
+    _garantirDiretorio(dirFinal);
+    
+    final caminhoCompleto = p.join(dirFinal, nomeArquivo);
+    final arquivo = File(caminhoCompleto);
+
+    if (!arquivo.existsSync()) {
+      criarArquivoSql(nomeArquivo: nomeArquivo, diretorioPersonalizado: dirFinal);
+    }
+
+    final blocoFormatado = '''
+
+${tituloSecao != null ? '-- [SEÇÃO: $tituloSecao]' : ''}
+$comandoSql
+''';
+
+    arquivo.writeAsStringSync(blocoFormatado, mode: FileMode.append);
+    print('Comando SQL adicionado com sucesso no arquivo: $nomeArquivo');
+  }
+
+  /// 3. Reseta/Limpa um arquivo SQL específico
+  void resetarArquivoSql({
+    required String nomeArquivo,
+    String? diretorioPersonalizado,
+  }) {
+    final dirFinal = diretorioPersonalizado ?? diretorioBasePadrao;
+    criarArquivoSql(nomeArquivo: nomeArquivo, diretorioPersonalizado: dirFinal);
+    print('Arquivo SQL resetado: $nomeArquivo');
+  }
+
+  // ==========================================================================
+  // NOVAS FERRAMENTAS UNIVERSAIS ADICIONADAS PARA COBRIR 100% DO MUNDO SQL
+  // ==========================================================================
+
+  /// 4. Adiciona múltiplos comandos SQL de uma só vez (Em Lote / Batch)
+  void adicionarLoteComandosSql({
+    required String nomeArquivo,
+    required List<String> listaComandos,
+    String? tituloSecao,
+    String? diretorioPersonalizado,
+  }) {
+    final comandosUnificados = listaComandos.join('\n');
+    adicionarComandoSql(
+      nomeArquivo: nomeArquivo,
+      comandoSql: comandosUnificados,
+      tituloSecao: tituloSecao ?? 'Lote de Comandos SQL',
+      diretorioPersonalizado: diretorioPersonalizado,
+    );
+  }
+
+  /// 5. Adiciona um bloco de Transação Segura (BEGIN / COMMIT / ROLLBACK) de forma genérica
+  void adicionarTransacaoSql({
+    required String nomeArquivo,
+    required List<String> comandosTransacao,
+    String? tituloSecao,
+    String? diretorioPersonalizado,
+  }) {
+    final blocoTransacao = '''
+BEGIN TRANSACTION;
+
+${comandosTransacao.join('\n')}
+
+COMMIT;
+''';
+
+    adicionarComandoSql(
+      nomeArquivo: nomeArquivo,
+      comandoSql: blocoTransacao,
+      tituloSecao: tituloSecao ?? 'Bloco de Transação Segura',
+      diretorioPersonalizado: diretorioPersonalizado,
+    );
+  }
+
+  /// 6. Adiciona Views, Procedures, Triggers ou Funções Personalizadas de forma genérica
+  void adicionarObjetoBancoSql({
+    required String nomeArquivo,
+    required String tipoObjeto, // Ex: VIEW, PROCEDURE, TRIGGER, FUNCTION
+    required String nomeObjeto,
+    required String corpoObjetoSql,
+    String? diretorioPersonalizado,
+  }) {
+    final scriptObjeto = '''
+-- Criação/Definição de $tipoObjeto: $nomeObjeto
+CREATE OR REPLACE $tipoObjeto $nomeObjeto AS
+$corpoObjetoSql;
+''';
+
+    adicionarComandoSql(
+      nomeArquivo: nomeArquivo,
+      comandoSql: scriptObjeto,
+      tituloSecao: 'Objeto de Banco: $tipoObjeto ($nomeObjeto)',
+      diretorioPersonalizado: diretorioPersonalizado,
+    );
+  }
+
+  /// 7. Adiciona Índices de Otimização de Performance genéricos
+  void adicionarIndiceGenerico({
+    required String nomeArquivo,
+    required String nomeIndice,
+    required String nomeTabela,
+    required List<String> colunas,
+    String? diretorioPersonalizado,
+  }) {
+    final colunasStr = colunas.join(', ');
+    final scriptIndex = '''
+CREATE INDEX IF NOT EXISTS $nomeIndice ON $nomeTabela ($colunasStr);
+''';
+
+    adicionarComandoSql(
+      nomeArquivo: nomeArquivo,
+      comandoSql: scriptIndex,
+      tituloSecao: 'Índice de Performance: $nomeIndice',
+      diretorioPersonalizado: diretorioPersonalizado,
+    );
+  }
+
+  /// 8. Lê todo o conteúdo atual de um arquivo SQL gerado (para auditoria ou inspeção)
+  String lerConteudoArquivoSql({
+    required String nomeArquivo,
+    String? diretorioPersonalizado,
+  }) {
+    final dirFinal = diretorioPersonalizado ?? diretorioBasePadrao;
+    final caminhoCompleto = p.join(dirFinal, nomeArquivo);
+    final arquivo = File(caminhoCompleto);
+
+    if (arquivo.existsSync()) {
+      return arquivo.readAsStringSync();
+    } else {
+      print('Aviso: O arquivo $nomeArquivo não existe no diretório $dirFinal.');
+      return '';
+    }
+  }
+
+  /// 9. Verifica se um arquivo SQL específico já existe na pasta
+  bool arquivoSqlExiste({
+    required String nomeArquivo,
+    String? diretorioPersonalizado,
+  }) {
+    final dirFinal = diretorioPersonalizado ?? diretorioBasePadrao;
+    final caminhoCompleto = p.join(dirFinal, nomeArquivo);
+    return File(caminhoCompleto).existsSync();
+  }
+}.
+11. C:\laragon\www\servshop\wp-content\plugins\omni-multidropshipping-core\includes\integrations\omni-universal-backend-pro.php (código fonte em PHP a ser criado bem no final contendo todas as funções em PHP para tratar qualquer dado do APP a ser criado que seja sensível, privado, confindencial e motor de inteligência garantindo segurança através de backend com router seguro do qual o router está programado via ajax via ação 'omni_universal_router' e sendo tratado na função com o nome de 'executar' da classe OmniBackendUniversal do arquivo backends_service.dart deste prompt e onde a constante targetMethod da função 'executar' é representada pelo nome de cada função a ser criada / inclusa e chamada  no arquivo omni-universal-backend-pr.php a ser criado), portanto não é necessário criar nenhuma outro arquivo php pois todas as funções em PHP de backend ser criadas terão que ficar inclusas sobre o arquivo omni-universal-backend-pro.php e nem há necessidade de tratar funcionalidades da wordpress para a chamada de qualquer função a ser criada e inclusa sobre o arquivo omni-universal-backend-pro.php pois no tratamento com de router ajax do qual possuo meu arquivo functions.php do meu tema da wordpress já possuo o router universal tratado com a ação 'omni_universal_router', aí neste caso vc não precisa criar nada sobre wordpress e apenas criar funções para o arquivo omni-universal-backend-pr.php mesmo, e de forma que cada função php a ser criada no arquivo omni-universal-backend-pr.php e de forma que você chame cada função PHP com a função OmniBackendUniversal.executar do arquivo backends_service.dart apresentado acima.
+================================================================================
+ETAPA 2: AUTENTICAÇÃO, CONEXÃO COM CONTA GOOGLE/YOUTUBE E SPLASH SCREEN
+================================================================================
+- Login unificado: Firebase Auth + OAuth2 Google Account (para acesso direto aos escopos do YouTube).
+- Biometria e Reconhecimento Facial (FaceID / Digital) para validação rápida de login e saques.
+- Splash Screen com animação neon ciano de sinal de transmissão ao vivo em loop.
+- Painel de Conexões de Canais (Estilo Prism Live, mas avançado): Gerenciamento de múltiplos destinos, alternância de canais do YouTube vinculados, status de conexão da API e painel de controle do escudo de áudio anti-strike por IA.
+
+
+================================================================================
+ETAPA 3: HOME, FEED INTELIGENTE DE YOUTUBERS E CHECKOUT DE LIVE PIX / SUBS
+================================================================================
+- Barra de Pesquisa Inteligente integrada à YouTube Data API para buscar canais, vídeos e transmissões ao vivo.
+- Feed Principal Duplo:
+  - Aba 1: Carrossel Hero de Lives ao vivo do ecossistema de Youtubers parceiros com preview em tempo real.
+  - Aba 2: Feed de YouTube Shorts infinitos gerados e cortados automaticamente por IA.
+- Filtros por Emoção Predominante da Live (EmotionSeek Integration).
+- Checkout Financeiro do Live Pix Ultra-Rápido & Assinaturas do Canal:
+  - Envio de Live Pix com conversão instantânea, mensagem na tela e TTS (Text-to-Speech) integrado ao player da live.
+  - Integração com Super Chat e Super Stickers nativos do YouTube sincronizados na mesma interface.
+
+
+================================================================================
+ETAPA 4: STUDIO DE TRANSMISSÃO AO VIVO (SUPERIOR AO PRISM LIVE), CHAT UNIFICADO E RECURSOS DE IA
+================================================================================
+1. RECURSOS DE TRANSMISSÃO E GESTÃO PROFISSIONAL (ESTILO PRISM LIVE + SUPERIORIDADE EM IA):
+   - **Mesa Diretora de Streaming (Multi-Destination & YouTube Direct Broadcast):** Configuração de título, descrição, tags, miniatura (thumbnail gerada por IA) e agendamento direto na API do YouTube com um toque.
+   - **Overlays Inteligentes e Widgets Modulares:** Inclusão de widgets personalizados de chat na tela, alertas de inscritos, metas de likes e doações flutuantes em Neon Ciano.
+   - **Motor Chamariz de Likes e Inscrições (Turbine de Canal):**
+     - Barra de Meta Dinâmica Neon na tela (ex: "Faltam 50 Likes para a IA soltar um presente/efeito VIP").
+     - Efeito Like Boost: Destaque visual no chat quando um usuário se inscreve ou curte o vídeo do YouTube em tempo real.
+   - **Timeline de Progresso Emocional (EmotionSeek):** Segmentos coloridos gerados por IA na barra de progresso para destacar momentos de alta energia mapeados durante a transmissão no YouTube.
+   - **Escudo de Áudio Inteligente Anti-Strike (Content ID Shield):** Filtro ativo por IA que suprime músicas protegidas por direitos autorais no ambiente externo antes de enviar o fluxo para o YouTube.
+   - **Troca Dinâmica de Cenários (Virtual Background):** Substituição de fundo em tempo real sem necessidade de tecido verde físico (Chroma Key).
+   - **Modo Auto-YouTuber (Descanso Ativo):** Automação que permite à IA manter o canal engajado com vídeos gerados sinteticamente quando o criador estiver offline.
+
+2. MOTOR DE DIVISÃO FINANCEIRA (SPLIT DE DOAÇÕES E SUBS):
+   - Repasses automáticos de Live Pix com retenção transparente e saque imediato via Pix.
+   - Gestão de estornos e proteção antifraude.
+
+3. PAINEL DE ENCERRAMENTO E MÉTRICAS DO YOUTUBE:
+   - Relatório pós-live detalhado: tempo de exibição, pico de espectadores simultâneos obtidos na API do YouTube, total arrecadado no Live Pix, novos inscritos conquistados e lista de YouTube Shorts gerados automaticamente prontos para postagem com um clique.
+   - main.dart unificando toda a arquitetura modular."
+
+

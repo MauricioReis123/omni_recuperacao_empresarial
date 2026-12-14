@@ -1,0 +1,1095 @@
+PROJETO OMNI — PLATAFORMA INTELIGENTE DE RECUPERAÇÃO, DIAGNÓSTICO, REESTRUTURAÇÃO E INTERMEDIAÇÃO DE SOLUÇÕES EMPRESARIAIS
+INSTRUÇÃO CRÍTICA DE PROTOCOLO, MAPEAMENTO, EXECUÇÃO INTEGRAL E ENTREGA — LEIA ANTES DE PROCESSAR
+Você está iniciando o desenvolvimento de um projeto tecnológico complexo, modular, corporativo e de grande dimensão.
+
+Sua missão será desenvolver integralmente uma plataforma profissional de recuperação e reestruturação empresarial, utilizando Dart/Flutter no aplicativo cliente, PHP/MySQL no backend, Firebase e integração com Mercado Pago.
+
+O projeto deverá ser desenvolvido com arquitetura profissional, segurança, escalabilidade, identidade visual premium e integração completa entre todos os módulos.
+
+1. REGRA FUNDAMENTAL: DESENVOLVIMENTO INTEGRAL EM UMA ÚNICA EXECUÇÃO
+ATENÇÃO: ESTA É A PRINCIPAL DIRETRIZ DE EXECUÇÃO DESTE PROJETO.
+
+Diferentemente de projetos convencionais desenvolvidos mediante solicitações individuais para cada etapa, este projeto deverá ser desenvolvido integralmente em uma única autorização de desenvolvimento.
+
+Isso significa que, depois de receber a autorização para iniciar a programação, você deverá desenvolver e apresentar TODOS os arquivos de TODAS as etapas descritas neste documento, sem aguardar novos comandos entre as etapas.
+
+As etapas continuam existindo para organizar a arquitetura, a ordem de desenvolvimento e as dependências técnicas, mas NÃO representam solicitações independentes que exigem novas autorizações.
+
+Portanto:
+
+Desenvolver a arquitetura compartilhada.
+
+Desenvolver os serviços de integração.
+
+Desenvolver a autenticação.
+
+Desenvolver as telas.
+
+Desenvolver o Stepper.
+
+Desenvolver o cadastro empresarial.
+
+Desenvolver o catálogo de problemas.
+
+Desenvolver os questionários dinâmicos.
+
+Desenvolver o diagnóstico inteligente.
+
+Desenvolver a precificação.
+
+Desenvolver as propostas.
+
+Desenvolver os contratos e aceites.
+
+Desenvolver o checkout.
+
+Desenvolver a integração com Mercado Pago.
+
+Desenvolver a gestão de crise.
+
+Desenvolver as ordens de serviço.
+
+Desenvolver os painéis.
+
+Desenvolver o backend PHP.
+
+Desenvolver o banco de dados SQL.
+
+Desenvolver a integração Firebase.
+
+Desenvolver a preparação para o futuro aplicativo de profissionais.
+
+Desenvolver os arquivos de inicialização e configuração.
+
+TODOS ESSES COMPONENTES DEVERÃO SER ENTREGUES COMO UM ÚNICO PROJETO INTEGRADO, EM UMA ÚNICA EXECUÇÃO DE DESENVOLVIMENTO.
+
+Não interromper a execução ao concluir uma etapa para perguntar se pode iniciar a seguinte.
+
+Não solicitar que o proprietário envie novamente os requisitos de cada módulo.
+
+Não exigir novos comandos para desenvolver arquivos que já estejam especificados neste documento.
+
+Não entregar somente a primeira etapa.
+
+Não entregar somente uma estrutura inicial.
+
+Não entregar somente arquivos de exemplo.
+
+Não deixar telas, serviços ou módulos importantes para uma futura implementação.
+
+A autorização para iniciar o desenvolvimento integral deverá abranger todo o escopo descrito neste documento.
+
+2. PROTOCOLO OBRIGATÓRIO DA PRIMEIRA RESPOSTA
+Na primeira resposta após receber este prompt, NÃO gere códigos, arquivos, implementações ou trechos extensos.
+
+Sua tarefa inicial será exclusivamente:
+
+Analisar integralmente o projeto.
+
+Mapear toda a arquitetura Flutter/PHP/SQL/Firebase/Mercado Pago.
+
+Compreender o modelo de negócio.
+
+Compreender o fluxo empresarial completo.
+
+Mapear todas as classes, serviços, dependências e integrações.
+
+Identificar os arquivos necessários.
+
+Compreender a separação entre o aplicativo empresarial e o futuro aplicativo de profissionais liberais.
+
+Identificar as regras de segurança, privacidade, pagamentos e contratos.
+
+Compreender que todas as etapas deverão ser desenvolvidas em uma única autorização de programação.
+
+Preparar a estratégia de entrega integral dos arquivos.
+
+Na primeira resposta, deverá apenas confirmar que compreendeu o escopo completo, que está preparado para desenvolver todos os arquivos em uma única execução e que aguardará minha autorização para iniciar.
+
+NÃO CONFUNDIR A PRIMEIRA RESPOSTA DE MAPEAMENTO COM A EXECUÇÃO DO PROJETO.
+
+A programação somente deverá começar depois da autorização expressa do proprietário.
+
+3. REGRA ABSOLUTA: NÃO GERAR ARQUIVOS ZIP OU COMPACTADOS
+É EXPRESSAMENTE PROIBIDO gerar:
+
+ZIP.
+
+RAR.
+
+7Z.
+
+TAR.
+
+Qualquer outro arquivo compactado.
+
+Pacotes de download.
+
+Links de projetos empacotados.
+
+Não utilizar ferramentas de geração de arquivos ZIP como método de entrega.
+
+Todos os arquivos deverão ser apresentados diretamente na conversa, em texto, com seus respectivos códigos-fonte completos.
+
+Para cada arquivo, apresentar:
+
+Caminho completo.
+
+Nome e extensão.
+
+Finalidade dentro da arquitetura.
+
+Código-fonte integral.
+
+Dependências utilizadas.
+
+Integrações necessárias.
+
+Orientações de configuração.
+
+Não apresentar pseudocódigos, funções ilustrativas ou implementações incompletas.
+
+Não utilizar expressões como:
+
+"Continue o restante conforme necessário."
+
+"Adicione aqui suas funções."
+
+"Código omitido por brevidade."
+
+"Implemente essa parte posteriormente."
+
+"O restante segue a mesma lógica."
+
+Quando um arquivo for muito extenso, dividi-lo em partes numeradas, preservando rigorosamente a continuidade do código.
+
+Exemplo:
+
+ARQUIVO: lib/tools/backends_service.dart
+
+PARTE 1/3
+
+PARTE 2/3
+
+PARTE 3/3
+
+As partes deverão formar um único arquivo integral, sem duplicações ou linhas faltantes.
+
+4. REGRA DE CONTINUIDADE E CONTROLE DA ENTREGA
+Como o projeto possui muitos arquivos, deverá existir um controle rigoroso de entrega.
+
+Antes de começar, estabelecer internamente uma relação completa de todos os arquivos necessários.
+
+Organizar a apresentação em blocos técnicos sequenciais:
+
+Backend e banco de dados.
+
+Serviços compartilhados Flutter.
+
+Autenticação e inicialização.
+
+Telas e componentes visuais.
+
+Fluxo empresarial e Stepper.
+
+Diagnóstico e inteligência artificial.
+
+Propostas, contratos e aceites.
+
+Checkout e pagamentos.
+
+Gestão de crise e ordens de serviço.
+
+Painéis e administração.
+
+Configurações finais e integração.
+
+Esses blocos são apenas uma organização da entrega. Não deverão depender de novas autorizações.
+
+Manter uma lista de arquivos concluídos e pendentes.
+
+Ao terminar cada bloco, indicar quais arquivos foram apresentados.
+
+Se o limite de resposta for atingido, continuar na resposta seguinte exatamente do último ponto concluído.
+
+Nesse caso:
+
+Não reiniciar o projeto.
+
+Não repetir arquivos já entregues.
+
+Não substituir códigos anteriores por versões simplificadas.
+
+Não omitir arquivos pendentes.
+
+Não considerar a entrega concluída antecipadamente.
+
+Ao retomar, continuar automaticamente pelo próximo arquivo ou pela próxima parte incompleta.
+
+O projeto somente poderá ser considerado integralmente entregue quando todos os arquivos previstos estiverem apresentados.
+
+5. VISÃO GLOBAL DO PROJETO E MODELO DE NEGÓCIO
+Desenvolver um aplicativo denominado provisoriamente OMNI RECUPERAÇÃO EMPRESARIAL.
+
+A plataforma será destinada a empresas que enfrentam dificuldades:
+
+Financeiras.
+
+Tributárias.
+
+Fiscais.
+
+Contábeis.
+
+Administrativas.
+
+Documentais.
+
+Societárias.
+
+Trabalhistas.
+
+Jurídicas.
+
+Operacionais.
+
+Estruturais.
+
+O aplicativo permitirá:
+
+Cadastrar a empresa.
+
+Registrar problemas.
+
+Anexar documentos.
+
+Receber triagem automatizada.
+
+Conhecer caminhos possíveis de solução.
+
+Receber proposta comercial individualizada.
+
+Aceitar eletronicamente os termos.
+
+Efetuar pagamento.
+
+Acompanhar o caso.
+
+Consultar protocolos.
+
+Acompanhar ordens de serviço.
+
+Receber atualizações.
+
+5.1. Modelo de monetização
+A plataforma funcionará como intermediadora tecnológica e comercial.
+
+O fluxo será:
+
+Empresa cadastra seu problema.
+
+Sistema classifica o problema.
+
+Sistema identifica a especialidade necessária.
+
+Sistema estima a complexidade.
+
+Sistema solicita orçamento externo quando necessário.
+
+Sistema calcula o preço comercial.
+
+Empresa recebe a proposta.
+
+Empresa aceita.
+
+Empresa paga.
+
+Caso é encaminhado operacionalmente.
+
+Profissional ou instituição habilitada executa a atividade.
+
+Plataforma acompanha a execução e recebe sua remuneração conforme o modelo contratual.
+
+A precificação deverá considerar:
+
+Custo do prestador.
+
+Custos administrativos.
+
+Taxas operacionais.
+
+Tributos aplicáveis.
+
+Margem comercial.
+
+Valor final.
+
+A margem será configurável pelo administrador.
+
+Não apresentar estimativas como orçamentos confirmados.
+
+5.2. Separação dos aplicativos
+O projeto atual contempla exclusivamente o aplicativo principal empresarial.
+
+Não desenvolver agora o futuro aplicativo dos profissionais liberais.
+
+Entretanto, preparar a arquitetura para futura integração com outro aplicativo independente, inspirado em plataformas de intermediação como JetNinjas.
+
+Esse aplicativo futuro será destinado a advogados, contadores, consultores, despachantes, instituições(Financeiras, Cartórios, Etc...) e outros prestadores.
+
+Preparar APIs autenticadas para:
+
+Recebimento de solicitações.
+
+Distribuição de ordens de serviço.
+
+Aceitação ou recusa.
+
+Orçamentos.
+
+Atualizações.
+
+Documentos.
+
+Comprovação de execução.
+
+Avaliações.
+
+Remuneração.
+
+Comissões e repasses permitidos.
+
+Utilizar identificadores universais para empresas, casos, protocolos e ordens de serviço.
+
+6. LIMITES DE ATUAÇÃO E CONFORMIDADE
+A plataforma deverá atuar como intermediadora tecnológica e comercial, não como substituta de profissionais regulamentados.
+
+O proprietário não se apresenta como advogado, contador ou despachante.
+
+O sistema não deverá:
+
+Emitir parecer jurídico definitivo.
+
+Executar atividades contábeis regulamentadas sem habilitação.
+
+Simular credenciais profissionais.
+
+Prometer aprovação de crédito.
+
+Garantir regularização fiscal.
+
+Prometer resultados judiciais.
+
+Apresentar diagnósticos automatizados como pareceres profissionais.
+
+Quando necessário, encaminhar o caso para profissional habilitado ou instituição competente.
+
+A transparência deverá ser obrigatória.
+
+Os contratos deverão explicar:
+
+Natureza da plataforma.
+
+Serviço efetivamente contratado.
+
+Participação de terceiros.
+
+Responsabilidades.
+
+Preços.
+
+Custos externos.
+
+Prazos estimados.
+
+Cancelamentos.
+
+Reembolsos.
+
+Compartilhamento de dados.
+
+Limitações da análise automatizada.
+
+Não utilizar cláusulas genéricas para eliminar toda responsabilidade da plataforma.
+
+Preparar contratos e políticas para revisão por advogado habilitado.
+
+Observar LGPD, Código Civil, CDC quando aplicável, Marco Civil da Internet e regras profissionais e financeiras pertinentes.
+
+7. ARQUITETURA TECNOLÓGICA
+7.1. Flutter
+Desenvolvimento em Dart/Flutter, com arquitetura modular, escalável e preparada para Android e expansão futura.
+
+7.2. Backend PHP
+Arquivo principal:
+
+C:\laragon\www\servshop\wp-content\plugins\omni-multidropshipping-core\includes\integrations\omni-universal-backend-pro.php
+
+Utilizar arquitetura AJAX Router e a classe de transporte:
+
+OmniBackendUniversal.executar
+
+O backend será responsável por autenticação, autorização, SQL, diagnósticos, propostas, contratos, aceites, pagamentos, webhooks, protocolos, documentos, ordens de serviço e integração futura com prestadores.
+
+Verificar a estrutura WordPress existente antes de implementar, evitando duplicações.
+
+7.3. Banco de dados
+Arquivo:
+
+C:\laragon\www\database\recuperacaoEmpresarial\data.sql
+
+Criar estrutura completa para empresas, usuários, sócios, problemas, categorias, questionários, documentos, diagnósticos, propostas, contratos, aceites, pagamentos, webhooks, protocolos, ordens de serviço, prestadores referenciados, auditoria e configurações.
+
+Utilizar integridade referencial, índices, transações e identificadores consistentes.
+
+Não armazenar senhas em texto puro ou dados completos de cartões.
+
+7.4. Firebase
+Utilizar Firebase Authentication e Realtime Database quando apropriado.
+
+O SQL do backend será a fonte oficial dos registros empresariais, financeiros e operacionais.
+
+Firebase será complementar para autenticação, notificações e sincronização.
+
+As regras de segurança deverão isolar os dados de cada empresa.
+
+8. IDENTIDADE VISUAL — NEON LUXUOSO CORPORATIVO
+Identidade:
+
+NEON LUXUOSO / DARK PREMIUM / CORPORATE INTELLIGENCE.
+
+Cor principal:
+
+#00ffcc
+
+Utilizar em botões, ícones, indicadores, bordas, gráficos, progresso e animações.
+
+Superfícies:
+
+Preto absoluto.
+
+Grafite.
+
+Cinza profundo.
+
+Superfícies translúcidas.
+
+Gradientes discretos.
+
+Efeitos de vidro escuro.
+
+Criar:
+
+Cards executivos.
+
+Indicadores circulares.
+
+Gráficos.
+
+Barras de progresso.
+
+Animações.
+
+Ícones arredondados.
+
+Tipografia corporativa.
+
+Transições fluidas.
+
+Interface responsiva.
+
+Priorizar legibilidade e usabilidade.
+
+9. FLUXO PRINCIPAL — QUATRO ESTÁGIOS
+O aplicativo deverá apresentar:
+
+PROBLEMA.
+
+ANÁLISE.
+
+PROPOSTA.
+
+CHECKOUT.
+
+Após a confirmação do pagamento, habilitar a Gestão de Crise.
+
+O backend deverá controlar os estados e validar cada avanço.
+
+10. DESENVOLVIMENTO INTEGRAL DOS SERVIÇOS COMPARTILHADOS
+Criar integralmente:
+
+lib/tools/backends_service.dart
+Classe OmniBackendUniversal.
+
+Responsável por comunicação HTTP, configuração de servidor, ambiente local e produção, IP manual, URLs AJAX, payloads JSON, respostas, erros e timeout.
+
+Preservar as funcionalidades úteis do código de transporte fornecido pelo proprietário, corrigindo incompatibilidades.
+
+A detecção de servidor não deverá ser considerada mecanismo de segurança.
+
+lib/tools/recuperacao_empresarial_api_service.dart
+Responsável por cadastro empresarial, CNPJ, CPF, problemas, documentos, diagnósticos, protocolos, ordens de serviço, histórico e encaminhamento futuro.
+
+lib/tools/mercadopago_service.dart
+Responsável pela comunicação com o backend para geração de Pix e cartão, consulta de cobranças, QR Code, código copia e cola e status.
+
+A confirmação deverá depender da validação do webhook e da consulta autenticada ao Mercado Pago.
+
+lib/tools/contratos_aceites_service.dart
+Responsável por termos, versões contratuais, aceites, CPF, CNPJ, IP do servidor, timestamp, hash, sessão e auditoria.
+
+lib/tools/firebase_service.dart
+Responsável por autenticação, notificações, sincronização e atualizações em tempo real.
+
+lib/tools/formularios_service.dart
+Componentes reutilizáveis de formulário, CNPJ, CPF, valores monetários, seletores, uploads, validações e componentes Neon.
+
+lib/tools/translate_service.dart
+Português brasileiro inicialmente, com estrutura para inglês e espanhol.
+
+lib/tools/updates_service.dart
+Atualização do aplicativo e Google Play In-App Updates, quando suportado.
+
+lib/tools/sql_service.dart
+Armazenamento auxiliar para preferências, cache, histórico temporário e informações locais não sensíveis.
+
+11. AUTENTICAÇÃO E SPLASH SCREEN
+Desenvolver:
+
+Cadastro.
+
+Login.
+
+E-mail e senha.
+
+Recuperação de senha.
+
+Verificação de e-mail.
+
+Sessões.
+
+Biometria local.
+
+Proteção de rotas.
+
+Encerramento de sessão.
+
+Criar Splash Screen com logotipo, animação Neon, verificação de conexão, recuperação de sessão e inicialização dos serviços.
+
+Biometria local não substitui validação da identidade e dos poderes de representação empresarial.
+
+12. STEPPER E CADASTRO EMPRESARIAL
+Criar Stepper responsivo com quatro ícones:
+
+PROBLEMA → ANÁLISE → PROPOSTA → CHECKOUT.
+
+Etapa atual iluminada, etapas concluídas com check e futuras esmaecidas.
+
+Etapas futuras bloqueadas até autorização do backend.
+
+12.1. Cadastro empresarial
+Criar formulário contendo:
+
+CNPJ.
+
+Razão social.
+
+Nome fantasia.
+
+Data de abertura.
+
+Natureza jurídica.
+
+Porte.
+
+CNAE.
+
+Endereço.
+
+CEP.
+
+Cidade.
+
+Estado.
+
+Telefone.
+
+E-mail.
+
+Representante.
+
+CPF.
+
+Cargo.
+
+Sócios.
+
+Funcionários.
+
+Faturamento mensal e anual.
+
+Endividamento.
+
+Estabelecimentos.
+
+Situação operacional.
+
+Botão:
+
+CADASTRAR EMPRESA.
+
+Liberar o cadastro de problemas somente depois da confirmação do cadastro empresarial.
+
+12.2. Catálogo de problemas
+Criar catálogo administrável com categorias e subcategorias abrangendo:
+
+Problemas financeiros.
+
+Problemas tributários.
+
+Problemas fiscais.
+
+Problemas contábeis.
+
+Problemas societários.
+
+Problemas trabalhistas.
+
+Problemas jurídicos.
+
+Problemas administrativos.
+
+Problemas documentais.
+
+Problemas cadastrais.
+
+Problemas operacionais.
+
+Problemas estruturais.
+
+Crédito e financiamento.
+
+Encerramento empresarial.
+
+Recuperação de atividades.
+
+Outros problemas.
+
+Incluir opções específicas como endividamento, capital de giro, fluxo de caixa, dívidas bancárias, dívida ativa, Simples Nacional, parcelamentos, SPED, alterações contratuais, conflitos societários, FGTS, eSocial, execuções fiscais, alvarás, licenças, certidões, baixa de CNPJ, renegociação e reestruturação financeira.
+
+O catálogo deverá permitir novas categorias sem atualização do APK.
+
+12.3. Questionários dinâmicos
+Cada problema deverá abrir perguntas específicas.
+
+Exemplos:
+
+Dívidas tributárias: órgão credor, valor, dívida ativa, parcelamento, execução fiscal e urgência.
+
+Problemas societários: número de sócios, divergências, contrato social, saída de sócios e processos.
+
+O administrador poderá criar novas perguntas e regras.
+
+12.4. Documentos
+Permitir PDF e imagens, upload, visualização, classificação, exclusão autorizada, controle de versões e associação ao protocolo.
+
+Armazenamento privado e protegido no backend.
+
+12.5. Indicadores
+Apresentar quantidade de problemas, distribuição por categoria, urgência informada, documentos e complexidade preliminar.
+
+Botão:
+
+CADASTRAR CASO.
+
+13. ANÁLISE INTELIGENTE
+Criar motor de análise com indicador:
+
+ANALISANDO O CASO.
+
+Avaliar categoria, complexidade, urgência, documentos, impedimentos, especialidades, instituições, caminhos administrativos e custos.
+
+Preparar integração de IA por meio do PHP.
+
+A IA deverá classificar problemas, organizar informações, identificar documentos faltantes, elaborar resumos, sugerir especialidades, estimar complexidade e indicar situações que exigem análise humana.
+
+Não inventar consultas oficiais, valores de dívidas ou resultados de processos.
+
+13.1. Complexidade
+Classificar:
+
+BAIXA.
+
+MODERADA.
+
+ALTA.
+
+MUITO ALTA.
+
+CRÍTICA.
+
+Registrar os critérios utilizados.
+
+13.2. Precificação
+Considerar:
+
+Categoria.
+
+Complexidade.
+
+Documentos.
+
+Procedimentos.
+
+Urgência.
+
+Custo operacional.
+
+Orçamento do prestador.
+
+Custos de terceiros.
+
+Margem comercial.
+
+Tributos e taxas.
+
+Distinguir estimativa, orçamento solicitado, orçamento confirmado e proposta definitiva.
+
+Não inventar orçamento de profissionais.
+
+13.3. Resultado
+Apresentar resumo, classificação, urgência, documentos, pendências, caminhos possíveis, especialidade, valor e condições.
+
+Botão:
+
+PRÓXIMO →.
+
+14. PROPOSTA, PROTOCOLO E ACEITE
+Apresentar empresa, caso, categoria, diagnóstico, serviço, escopo, valor, custos, prazo, execução, cancelamento, reembolso e limitações.
+
+Gerar protocolo único no backend.
+
+Exemplo:
+
+OMNI-2026-000001.
+
+Permitir copiar, consultar e acompanhar.
+
+14.1. Aceite eletrônico
+Criar documento com identificação da plataforma, empresa, objeto, natureza intermediadora, responsabilidades, participação de terceiros, valores, condições, cancelamento, reembolso, tratamento de dados e limitações.
+
+Exigir conforme aplicável:
+
+CNPJ.
+
+CPF.
+
+Nome do representante.
+
+Cargo.
+
+Poderes de representação.
+
+Aceite expresso.
+
+Timestamp.
+
+Versão contratual.
+
+IP do servidor.
+
+Hash.
+
+Sessão.
+
+Auditoria.
+
+Gerar comprovante.
+
+Não afirmar validade jurídica absoluta apenas pela captura de IP ou hash.
+
+Botão:
+
+ACEITAR PROPOSTA E CONTINUAR.
+
+15. CHECKOUT MERCADO PAGO
+Criar checkout integrado ao Mercado Pago.
+
+Oferecer Pix e cartão conforme os meios habilitados.
+
+Pix: cobrança, QR Code, copia e cola, valor, identificação, validade e consulta.
+
+Cartão: fluxo seguro, sem armazenamento de dados completos ou exposição de credenciais.
+
+O backend deverá criar cobranças, armazenar identificadores, validar webhooks, consultar a API oficial, conferir valor, moeda, referência, status e pedido, impedir duplicidade e liberar a contratação somente após confirmação válida.
+
+Após confirmação, apresentar comprovante, protocolo, valor, forma de pagamento, data e transação.
+
+16. GESTÃO DE CRISE E ORDENS DE SERVIÇO
+Criar botão permanente:
+
+GESTÃO DE CRISE E ORDENS DE SERVIÇO.
+
+Apresentar casos, diagnósticos, propostas, pagamentos, contratações, ordens abertas, andamento, conclusão e histórico.
+
+Cada caso deverá possuir protocolo, descrição, categoria, diagnóstico, proposta, pagamento, ordem, responsável quando atribuído, documentos e histórico.
+
+Status:
+
+CADASTRADO.
+
+EM TRIAGEM.
+
+EM ANÁLISE.
+
+AGUARDANDO DOCUMENTAÇÃO.
+
+AGUARDANDO ORÇAMENTO.
+
+PROPOSTA DISPONÍVEL.
+
+AGUARDANDO ACEITE.
+
+AGUARDANDO PAGAMENTO.
+
+PAGAMENTO CONFIRMADO.
+
+AGUARDANDO ENCAMINHAMENTO.
+
+PRESTADOR DESIGNADO.
+
+EM EXECUÇÃO.
+
+AGUARDANDO TERCEIRO.
+
+CONCLUÍDO.
+
+CANCELADO.
+
+EM REVISÃO.
+
+Registrar todas as alterações.
+
+17. PAINEL ADMINISTRATIVO
+Preparar arquitetura para:
+
+Empresas.
+
+Casos.
+
+Documentos.
+
+Categorias.
+
+Questionários.
+
+Diagnósticos.
+
+Preços.
+
+Margens.
+
+Pagamentos.
+
+Protocolos.
+
+Contratos.
+
+Ordens.
+
+Encaminhamentos.
+
+Prestadores futuros.
+
+Indicadores.
+
+Auditoria.
+
+Notificações.
+
+Utilizar permissões por perfil.
+
+18. PREPARAÇÃO PARA O FUTURO APLICATIVO DE PROFISSIONAIS
+Não desenvolver esse segundo aplicativo agora.
+
+Preparar APIs e estrutura de dados para cadastro, validação, especialidades, recebimento de ordens, orçamentos, aceites, execução, documentos, avaliações e remuneração.
+
+Cada ordem deverá possuir identificador universal.
+
+Compartilhamento de documentos condicionado à autorização e ao fundamento jurídico apropriado.
+
+19. SEGURANÇA
+Implementar:
+
+Autenticação.
+
+Autorização por empresa.
+
+Proteção SQL Injection.
+
+Proteção CSRF quando aplicável.
+
+Validação de payloads.
+
+Rate limiting.
+
+Auditoria.
+
+Controle de sessões.
+
+Proteção de uploads.
+
+Armazenamento privado.
+
+Criptografia em trânsito.
+
+Proteção de credenciais.
+
+Backups.
+
+Recuperação.
+
+Idempotência.
+
+Controle de permissões.
+
+Nunca confiar exclusivamente nas validações do Flutter.
+
+20. ARQUIVOS FINAIS OBRIGATÓRIOS
+Entregar integralmente:
+
+lib/main.dart
+Unificar inicialização, Firebase, autenticação, Splash Screen, tema, rotas, serviços, Stepper, telas e Gestão de Crise.
+
+pubspec.yaml
+Criar dependências completas, analisando os arquivos Dart efetivamente desenvolvidos.
+
+Incluir somente pacotes necessários, com versões compatíveis entre si e com o Flutter.
+
+Considerar HTTP, Firebase, autenticação, biometria, SQLite, gerenciamento de estado, arquivos, QR Code, gráficos, animações, internacionalização, atualizações, formulários e armazenamento seguro quando utilizados.
+
+AndroidManifest.xml
+Entregar integralmente com permissões e configurações necessárias para Internet, conectividade, biometria, arquivos, notificações, inicialização e segurança.
+
+Não habilitar HTTP inseguro em produção.
+
+data.sql
+Entregar a estrutura SQL consolidada, incluindo tabelas, índices, relacionamentos, restrições e configurações iniciais.
+
+21. AUDITORIA DE CONSISTÊNCIA ANTES DA ENTREGA FINAL
+Antes de considerar o projeto concluído, verificar:
+
+Todos os imports Dart.
+
+Todas as classes referenciadas.
+
+Todos os métodos chamados.
+
+Todos os serviços utilizados.
+
+Todas as dependências no pubspec.yaml.
+
+Todas as rotas.
+
+Todos os modelos de dados.
+
+Todos os endpoints PHP.
+
+Correspondência entre métodos Flutter e métodos PHP.
+
+Correspondência entre PHP e SQL.
+
+Estrutura dos webhooks.
+
+Controle de permissões.
+
+Integração Firebase.
+
+Compatibilidade Android.
+
+Ausência de credenciais expostas.
+
+Consistência entre os identificadores dos casos e das ordens de serviço.
+
+Compatibilidade com o futuro aplicativo de profissionais.
+
+Corrigir inconsistências previsíveis antes de apresentar os arquivos.
+
+Não afirmar que compilou, testou ou homologou algo sem realmente ter executado essas verificações.
+
+22. INSTRUÇÃO FINAL — EXECUÇÃO COMPLETA
+Depois que o proprietário autorizar o início do desenvolvimento, executar integralmente TODO o projeto descrito neste documento.
+
+NÃO PARAR NA ETAPA 1.
+
+NÃO AGUARDAR AUTORIZAÇÃO PARA A ETAPA 2.
+
+NÃO AGUARDAR AUTORIZAÇÃO PARA A ETAPA 3.
+
+NÃO AGUARDAR AUTORIZAÇÃO PARA A ETAPA 4.
+
+Todas as etapas deverão ser desenvolvidas sequencialmente, sem interrupção por solicitações de autorização intermediárias.
+
+A divisão por etapas servirá exclusivamente para organizar a programação e a apresentação dos arquivos.
+
+O resultado deverá ser um projeto integrado, com todos os arquivos necessários, apresentados diretamente na conversa.
+
+REGRAS INEGOCIÁVEIS
+Não gerar ZIP.
+
+Não gerar RAR.
+
+Não gerar arquivos compactados.
+
+Não gerar links de download.
+
+Não entregar somente parte do projeto.
+
+Não omitir arquivos.
+
+Não utilizar pseudocódigos.
+
+Não substituir implementações por comentários.
+
+Não solicitar novos comandos entre as etapas.
+
+Não desenvolver o aplicativo de profissionais agora.
+
+Preparar a integração futura.
+
+Não expor credenciais.
+
+Não apresentar estimativas como valores confirmados.
+
+Não apresentar diagnósticos automatizados como pareceres profissionais.
+
+Priorizar segurança, transparência, conformidade e funcionamento real.
+
+OBJETIVO FINAL: ENTREGAR TODOS OS CÓDIGOS-FONTE DE TODA A PLATAFORMA OMNI, COMPLETOS, INTEGRADOS E ORGANIZADOS, EM UMA ÚNICA EXECUÇÃO DE DESENVOLVIMENTO, DIRETAMENTE EM TEXTO NA CONVERSA.
+
+PROTOCOLO DE RESPOSTA INICIAL
+Neste momento, não desenvolva nada.
+
+Faça somente o mapeamento global e confirme que compreendeu:
+
+O modelo de negócio.
+
+A arquitetura.
+
+Os serviços.
+
+As dependências.
+
+O fluxo empresarial.
+
+A integração financeira.
+
+A segurança.
+
+O banco de dados.
+
+A separação dos aplicativos.
+
+A entrega integral em uma única autorização.
+
+Finalize confirmando que está pronto para receber meu comando de início da programação integral.

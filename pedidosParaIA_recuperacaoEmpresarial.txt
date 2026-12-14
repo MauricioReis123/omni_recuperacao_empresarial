@@ -1,0 +1,459 @@
+[INSTRUÇÃO CRÍTICA DE PROTOCOLO E EXECUÇÃO - LEIA ANTES DE PROCESSAR]:
+Você está iniciando o recebimento de um prompt de projeto complexo e modular. 
+Nesta PRIMEIRA MENSAGEM, você NÃO DEVE gerar códigos, trechos longos ou implementações. 
+
+A sua tarefa atual é estritamente:
+1. Analisar, absorver e mapear toda a estrutura global do sistema, o fluxo, os requisitos de design (Neon Luxuoso), a arquitetura de segurança (backend PHP/AJAX Router) e as etapas descritas abaixo.
+2. Confirmar explicitamente que compreendeu perfeitamente o escopo geral, a arquitetura de ferramentas (lib/tools), as dependências e o modelo de comunicação entre Flutter e PHP.
+3. Ficar em total PRONTIDÃO, aguardando que eu envie os próximos comandos e módulos por partes para, aí sim, executar cada um deles com base no contexto global que você mapeou agora.
+
+Responda apenas confirmando que entendeu o mapeamento global e que está pronto para receber os módulos por partes.
+
+---
+
+RESUMO E INFORMAÇÕES GERAIS DO PROMPT A SEREM MAPEADAS E MEMORIZADAS:
+Você irá desenvolver a estrutura completa e profissional de um aplicativo revolucionário de RECUPERAÇÃO E RESTRUTURAÇÃO EMPRESARIAL em Dart/Flutter, permitindo que empresas com qualquer tipo de crise (crises financeiras, estruturais, documentais, tributárias, societárias, etc.) possam se cadastrar, diagnosticar seus problemas e buscar a solução perfeita de forma automatizada e segura.
+
+O aplicativo atua estritamente como intermediário tecnológico e administrativo por meio de aceites digitais com 4 etapas principais:
+1. Coletando o cadastro da empresa em crise por meio de uma tela de formulário inicial com tratamento de dados em SQL.
+2. Processando análise e diagnóstico do problema.
+3. Processando a apresentação da proposta com o valor cobrado de serviço mediante a análise processada na etapa anterior, apresentação do protocolo de cadastro do problema e assinatura com aceite digital. 
+4. Processando o pagamento prévio com o valor real e integral do serviço contratado via API do Mercado Pago no backend, gravando os dados de forma blindada em banco de dados SQL do qual o caso cadastrado em banco de dados SQL será encaminhado posterioriormente para profissionais liberais competentes pós quitação confirmada com webhook do mercado pago para que seja prestada a solução do problema cadastrado.
+
+DIRETRIZ DE DESIGN VISUAL (NEON LUXUOSO & HIGH CONTRAST):
+
+Detalhes menores, botões de ação principal, ícones de destaque, bordas de status de conformidade e marcas de progresso de reestruturação devem utilizar a cor NEON CIANO luminosa: #00ffcc.
+
+Superfícies maiores (cards de casos, dashboards executivos, fundos de bottom sheets e menus) devem utilizar cores escuras e levemente transparentes (cinza muito escuro, preto absoluto e tons profundos) para proporcionar um ambiente de alto padrão, luxuoso e imersivo (Dark Mode Premium).
+
+SEGURANÇA DE DADOS E ARQUITETURA DE SERVIÇOS (PHP ROUTER / BACKEND LOCAL):
+O aplicativo comunica-se com um ambiente PHP local / Laragon ou em Produção (C:\laragon\www\servshop\wp-content\plugins\omni-multidropshipping-core\includes\integrations\omni-universal-backend-pro.php) através de um AJAX Router seguro via ação omni_universal_router e a classe OmniBackendUniversal.executar, garantindo que dados sensíveis, chaves de API do Mercado Pago, regras de split/repasses e operações SQL fiquem protegidos no backend e nunca expostos no código cliente do Flutter.
+
+Para qualquer tratamento de qualquer dado em SQL que seja privativo como dados de empresa em crise e coleta dos problemas devem ser tratados também com chamadas de backend seguro sendo com OmniBackendUniversal.executar criando funções de SQL adequadas para o tratamento dos dados SQL no arquivo PHP de backend (C:\laragon\www\servshop\wp-content\plugins\omni-multidropshipping-core\includes\integrations\omni-universal-backend-pro.php) chamado com OmniBackendUniversal.executar e o arquivo .sql para o tratamento de qualquer dados da empresa em crise e dos problemas terá que ficar em "C:\laragon\www\database\recuperacaoEmpresarial\data.sql". com identificadores de cada empresa sobre o banco de dados e para facilitar filtrar cada empresa, problema cadastrado, etc...
+
+O Firebase Realtime Database é utilizado para gerenciar notificações em tempo real, status de andamento dos diagnósticos e sincronização de painéis.
+
+IMPORTANTE: O desenvolvimento será feito por etapas (módulos) para garantir código completo, profissional e de alta qualidade, sem truncar nem omitir detalhes.
+
+
+---------------------------------------------------------------------------------------------------------
+ETAPA 1: ARQUITETURA DE FERRAMENTAS COMPARTILHADAS (LIB/TOOLS).
+Para esta PRIMEIRA ETAPA, gere cada arquivo com o código fonte completo dos arquivos incluindo os novos serviços de integração com o ecossistema de reestruturação:
+
+ - Primeiramente você deve criar o arquivo C:\laragon\www\servshop\wp-content\plugins\omni-multidropshipping-core\includes\integrations\omni-universal-backend-pro.php(contendo funções para processamento com backend seguro de pagamentos do Mercado Pago, gravações SQL blindadas e validação de aceites digitais) para serem chamados com OmniBackendUniversal.executar do arquivo lib/tools/backends_service.dart exposto neste prompt, OBS: declarações de credenciais de APIs como do mercado pago, credenciais de IAs, etc... devem ficar declaradas neste arquivo omni-universal-backend-pro.php a ser criado para não precisar declarar nenhuma credencial sensível em arquivos dart pra assim ficar em um cenário totalmente seguro.
+
+lib/tools/recuperacao_empresarial_api_service.dart:
+
+Gerenciamento de diagnóstico automatizado de crise empresarial (tributária, fiscal, societária e financeira).
+
+Validação de CNPJ e CPF de sócios via backend.
+
+Geração e controle das Ordens de Serviço (OS) de reestruturação.
+
+lib/tools/mercadopago_service.dart (Base segura via PHP Router para recebimento prévio):
+
+Comunicação via AJAX Router com o backend PHP para geração instantânea de cobranças Pix / Cartão antes da liberação do cadastro para os parceiros.
+
+Webhook de confirmação de pagamento para liberar o fluxo de processamento SQL.
+
+lib/tools/contratos_aceites_service.dart:
+
+Gestão do contrato de BPO e Software para empresas em crise.
+
+Captura de IP, Hash de Rastreabilidade, timestamp exato do aceite digital, CPF do Sócio e CNPJ da Empresa.
+
+lib/tools/firebase_service.dart:
+
+Gerenciamento do Firebase Realtime Database para notificações de status de atendimento e rastreio em tempo real.
+
+lib/tools/formularios_service.dart (Componentes com identidade visual Neon Ciano).
+
+lib/tools/translate_service.dart (Suporte a múltiplos idiomas para o painel corporativo).
+
+lib/tools/updates_service.dart (Google Play In-App Updates).
+
+lib/tools/sql_service.dart (Camada com tratamento de dados menos relevantes unificada SQL / SQLite / Laragon para históricos temporários, cache offline e preferências).
+
+lib/tools/backends_service.dart (Comunicação segura via AJAX Router com o PHP local) contendo o código fonte a seguir:
+import 'dart:convert';
+import 'dart:io';
+import 'package:flutter/foundation.dart';
+import 'package:http/http.dart' as http;
+
+class OmniBackendUniversal {
+  static String? _ipManualForcado;
+  static String? _ipDinamicoDetectado;
+
+  static const String _domainLocalhost = 'http://localhost';
+  static const String _domainAndroidEmulator = 'http://10.0.2.2';
+  static const String _domainProduction =
+      'https://www.servshop.com.br';
+
+  static const String _wpPath = '/servshop/wp-admin/admin-ajax.php';
+  static const Duration _timeoutRequisicao =
+      Duration(seconds: 15);
+  static const Duration _timeoutVarredura =
+      Duration(milliseconds: 700);
+
+  /// Define o endereço manual do servidor.
+  static void definirIpManual(String ipDigitado) {
+    String ipLimpo = ipDigitado.trim();
+
+    if (ipLimpo.isEmpty) {
+      _ipManualForcado = null;
+      _ipDinamicoDetectado = null;
+      return;
+    }
+
+    if (!ipLimpo.startsWith('http://') &&
+        !ipLimpo.startsWith('https://')) {
+      ipLimpo = 'http://$ipLimpo';
+    }
+
+    while (ipLimpo.endsWith('/')) {
+      ipLimpo = ipLimpo.substring(0, ipLimpo.length - 1);
+    }
+
+    final uri = Uri.tryParse(ipLimpo);
+
+    if (uri == null ||
+        uri.host.isEmpty ||
+        (uri.scheme != 'http' && uri.scheme != 'https')) {
+      throw FormatException(
+        'Endereço IP ou URL inválida: $ipDigitado',
+      );
+    }
+
+    _ipManualForcado = ipLimpo;
+    _ipDinamicoDetectado = null;
+
+    debugPrint('[OMNI] IP MANUAL: $_ipManualForcado');
+  }
+
+  static void limparCacheIp() {
+    _ipDinamicoDetectado = null;
+  }
+
+  /// PRIORIDADE:
+  /// 1. IP manual.
+  /// 2. IP dinâmico encontrado.
+  /// 3. Produção.
+  /// 4. Localhost / emulador / varredura.
+  static Future<String> get baseUrl async {
+    // 1. PRIORIDADE ABSOLUTA: IP MANUAL.
+    // Funciona também em APK RELEASE.
+    if (_ipManualForcado != null &&
+        _ipManualForcado!.isNotEmpty) {
+      debugPrint(
+        '[OMNI] UTILIZANDO IP MANUAL: $_ipManualForcado',
+      );
+
+      return _ipManualForcado!;
+    }
+
+    // 2. Cache de IP descoberto.
+    if (_ipDinamicoDetectado != null) {
+      return _ipDinamicoDetectado!;
+    }
+
+    // 3. Produção somente quando não existe IP manual.
+    if (!kDebugMode) {
+      return _domainProduction;
+    }
+
+    // 4. Windows Desktop.
+    if (!kIsWeb &&
+        defaultTargetPlatform == TargetPlatform.windows) {
+      return _domainLocalhost;
+    }
+
+    // 5. Emulador Android.
+    if (!kIsWeb &&
+        defaultTargetPlatform == TargetPlatform.android) {
+
+      if (await _testarConexaoRapida(
+        '$_domainAndroidEmulator$_wpPath',
+      )) {
+        _ipDinamicoDetectado = _domainAndroidEmulator;
+
+        return _ipDinamicoDetectado!;
+      }
+    }
+
+    // 6. Varredura de rede local.
+    final subRedes = await _obterSubRedesLocais();
+
+    for (final subRede in subRedes) {
+      final ipEncontrado = await _varrerSubRede(subRede);
+
+      if (ipEncontrado != null) {
+        _ipDinamicoDetectado = ipEncontrado;
+
+        return ipEncontrado;
+      }
+    }
+
+    return _domainLocalhost;
+  }
+
+  /// Descobre sub-redes IPv4 privadas.
+  static Future<List<String>> _obterSubRedesLocais() async {
+    final List<String> subRedes = [];
+
+    try {
+      if (!kIsWeb) {
+        final interfaces = await NetworkInterface.list(
+          includeLoopback: false,
+          type: InternetAddressType.IPv4,
+        );
+
+        for (final interface in interfaces) {
+          for (final endereco in interface.addresses) {
+            if (endereco.type != InternetAddressType.IPv4 ||
+                endereco.isLoopback) {
+              continue;
+            }
+
+            final partes = endereco.address.split('.');
+
+            if (partes.length != 4) continue;
+
+            final primeiro = int.tryParse(partes[0]) ?? 0;
+            final segundo = int.tryParse(partes[1]) ?? 0;
+
+            final privado =
+                primeiro == 10 ||
+                (primeiro == 172 &&
+                    segundo >= 16 &&
+                    segundo <= 31) ||
+                (primeiro == 192 && segundo == 168);
+
+            if (privado) {
+              final subRede =
+                  '${partes[0]}.${partes[1]}.${partes[2]}';
+
+              if (!subRedes.contains(subRede)) {
+                subRedes.add(subRede);
+              }
+            }
+          }
+        }
+      }
+    } catch (e) {
+      debugPrint('[OMNI] Erro de rede: $e');
+    }
+
+    if (subRedes.isEmpty) {
+      subRedes.add('192.168.12');
+    }
+
+    return subRedes;
+  }
+
+  /// Varredura por lotes.
+  static Future<String?> _varrerSubRede(
+    String subRede,
+  ) async {
+    const int tamanhoLote = 32;
+
+    for (int inicio = 1; inicio <= 254;
+        inicio += tamanhoLote) {
+
+      final int fim =
+          (inicio + tamanhoLote - 1).clamp(1, 254).toInt();
+
+      final List<Future<String?>> testes = [];
+
+      for (int i = inicio; i <= fim; i++) {
+        final ip = 'http://$subRede.$i';
+
+        testes.add(_verificarServidor(ip));
+      }
+
+      final resultados = await Future.wait(testes);
+
+      for (final resultado in resultados) {
+        if (resultado != null) {
+          return resultado;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  static Future<String?> _verificarServidor(
+    String ip,
+  ) async {
+    if (await _testarConexaoRapida('$ip$_wpPath')) {
+      return ip;
+    }
+
+    return null;
+  }
+
+  /// Teste HTTP rápido.
+  static Future<bool> _testarConexaoRapida(
+    String url,
+  ) async {
+    try {
+      final response = await http
+          .get(Uri.parse(url))
+          .timeout(_timeoutVarredura);
+
+      return response.statusCode >= 200 &&
+          response.statusCode < 500;
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// Monta a URL do WordPress.
+  static Future<String> getWpAjaxUrl(
+    String ajaxActionValue,
+  ) async {
+    final base = await baseUrl;
+
+    final uri = Uri.parse('$base$_wpPath').replace(
+      queryParameters: {
+        'action': ajaxActionValue,
+      },
+    );
+
+    return uri.toString();
+  }
+
+  /// Motor universal de transporte HTTP.
+  static Future<Map<String, dynamic>> executar({
+    required String ajaxActionValue,
+    required String targetMethod,
+    Map<String, dynamic> args =
+        const <String, dynamic>{},
+  }) async {
+    String? fullUrl;
+
+    try {
+      final payloadJson = jsonEncode({
+        'target_method': targetMethod,
+        'args': args,
+      });
+
+      fullUrl = await getWpAjaxUrl(ajaxActionValue);
+
+      debugPrint('================================');
+      debugPrint('[OMNI] SERVIDOR: $fullUrl');
+      debugPrint('[OMNI] MÉTODO: $targetMethod');
+      debugPrint('[OMNI] PAYLOAD: $payloadJson');
+
+      final response = await http
+          .post(
+            Uri.parse(fullUrl),
+            headers: {
+              'Content-Type':
+                  'application/x-www-form-urlencoded; charset=UTF-8',
+              'Accept': 'application/json',
+            },
+            body: {
+              'payload': payloadJson,
+            },
+          )
+          .timeout(_timeoutRequisicao);
+
+      debugPrint('[OMNI] HTTP: ${response.statusCode}');
+      debugPrint('[OMNI] RESPOSTA: ${response.body}');
+
+      if (response.statusCode != 200) {
+        return {
+          'success': false,
+          'message':
+              'Erro HTTP ${response.statusCode}.',
+          'raw': response.body,
+          'url': fullUrl,
+        };
+      }
+
+      final dynamic decoded = jsonDecode(response.body);
+
+      if (decoded is Map<String, dynamic>) {
+        return decoded;
+      }
+
+      return {
+        'success': false,
+        'message': 'Resposta JSON em formato inesperado.',
+        'raw': response.body,
+      };
+    } on FormatException catch (e) {
+      return {
+        'success': false,
+        'message': 'Erro de interpretação JSON: ${e.message}',
+        'url': fullUrl,
+      };
+    } on SocketException catch (e) {
+      return {
+        'success': false,
+        'message':
+            'Não foi possível alcançar o servidor Laragon.',
+        'details': e.message,
+        'url': fullUrl,
+      };
+    } catch (e) {
+      return {
+        'success': false,
+        'message': 'Erro de comunicação: $e',
+        'url': fullUrl,
+      };
+    }
+  }
+}.
+
+
+
+---------------------------------------------------------------------------------------------------------
+ETAPA 2: AUTENTICAÇÃO, SEGURANÇA, SPLASH SCREEN INICIAL DE CARREGAMENTO DO APP.
+
+ - Tela de Login unificado corporativo (Firebase Auth + E-mail/Senha com biometria e reconhecimento facial para sócios).
+
+ - Tela de aguarde de carregamento (Splash Screen inicial) com animação neon ciano em loop simbolizando diagnóstico e reerguimento empresarial.
+
+
+---------------------------------------------------------------------------------------------------------
+ETAPA 3: STEPPER PROFISSIONAL E CRIAÇÃO DAS TELAS COM O TRATAMENTO EM ETAPA SEQUENCIAL.
+
+ -  Criação de Stepper profissional, no topo deve ter um belíssimo stepper de altíssimo padrão que se adapte perfeitamente e elegantemente em dispositivos mobiles sendo composto por elegantes ícones arredondados indicando o estágio das 4 etapas de cada tela(problema, análise, proposta, checkout) e para cada tela que vá sendo tratada que neste caso o  ícone do stepper fique aceso, para telas que já foram tratadas que neste caso cada ícone do stepper de telas já tratadas para que seja renderizado um pequenino componente check elegante e para telas futuras que ainda não foram tratadas que cada ícone do stepper seja esmaecido.
+As condições visuais do stepper e de cada etapa devem ser controladas por sql com cados de identificação do usuário, para cada etapa tratada com sucesso os ícones do stepper podem ser clicáveis de forma que quando o usuário clicar ele vá para a etapa com a tela correspondente permitindo assim o usuário retornar a etapas anteriores que já foram tratadas com sucesso acessando a tela correspondente.
+
+
+1. A primeira tela referente ao primeiro estágio do Stepper da qual se trata principalmente de cadastros com coletas de dados em SQL sendo:
+
+ - Formulário para cadastro da empresa em crise contendo campos em ordem como: campos para coleta de dados da empresa como CNPJ, nome de fantasia, faturamento, etc... e contendo um botão "CADASTRAR EMPRESA" no final do formulário do cadastro da empresa.
+ - Formulário para coleta e diagnóstico do problema da empresa em crise contendo comboboxe com uma infinidade de tipos de problemas empresariais mais recorrentes para a empresa selecionar e além do combobox conter também botão para upload de documentos da empresa em crise e botão de visualização de documento e conter também campos complementares para a coleta do problema da empresa, conter também campos interativos para a empresa em crise preencherem seus gargalos (tributários, judiciais, trabalhistas, documentais) e onde qualquer dado preenchido no formulário para coleta do problema da empresa devem ser tratados com registro em banco de dados SQL, OBS: o formulário para cadastro do problema da empresa só deve ficar editável/disponível mediante se a empresa se cadastrar primeiro de forma completa e com sucesso o formulário de cadastro de empresa solicitado acima, até porque no formulário de cadastro do problema da empresa serão tratados dados da empresa, e no formulário de cadastro do problema deve ter o botão "CADASTRAR CASO".
+ - Componentes gráficos profissionais com indicadores super elegantes em dart que reajam estatisticamente sobre a coleta do problema da empresa.
+Ao ser clicado no botão "CADASTRAR CASO" do formulário de cadastro do problema que aí a empresa em crise/usuário seja redirecionado para a etapa 2 (segunda tela do estágio tratado com o stepper), conforme tratada a seguir.
+
+ 
+2. A segunda tela referente ao segundo estágio do Stepper da qual se trata da análise com amplo diagnóstico inteligente real do problema coletado e orientações:
+
+ - Motor de inteligência automático para busca da solução do respectivo problema cadastrado pela empresa em crise e tratamento de forma totalmente real e inteligente para consulta do valor real a ser cobrado pelo problema cadastrado pela empresa em crise e contendo elemento informativo no topo da tela com texto "ANALISANDO O CASO" que seja exposto durante a análise inteligente.
+ - Componente indicador super elegante em dart que reaja estatisticamente ao final da análise inteligente do problema cadastrado pela empresa em crise.
+ - Componente de Texto para orientações do problema analisado pelo motor de análise inteligente do problema cadastrado.
+ - Botão "PRÓXIMO->" no rodapé do qual a empresa em crise / usuário seja redirecionado para o terceiro estágio do stepper (terceira tela do estágio tratado com o stepper), conforme tratada a seguir.
+
+
+3. A terceira tela referente ao terceiro estágio do Stepper do qual se trata da apresentação da proposta, protocolo e aceite digital.
+
+ - Elementos elegantes em dart adequados para apresentação da proposta com o valor real diagnosticado pela análise do segundo estpagio do Stepper.
+ - Elemento elegante de texto para a apresentação do protocolo em negrito de forma que a empresa em crise possa copiar para poder acompanhar o caso a ser solucionado.
+ - Aceite com elementos bem profissionais e elegantes para a composição do aceite eletrônico do contrato de BPO e software com captura obrigatória de CPF do Sócio se houver sócio, CNPJ da empresa e geração de Hash de rastreabilidade / IP e com termo de blindagem B2B anti-bypass, e contendo informações no aceite onde eu o proprietário do APP e o próprio APP fiquem blindados apenas no intuito da intermediação da prestação de solução do respectivo problema cadastrado pela empresa em crise de forma que a prestação do serviço será manualmente encaminhanda para profissionais liberais como advogados, contadores, despachantes, etc... ou eté mesmo para instituições que poderão prestar a respectiva solução do problema como cartórios, financeiras, etc...(mas o fato de profissionais liberais / instituições prestarem o respectivo serviço de solução creio que não precisa ficar exposto no texto do aceite), de forma que meu APP apenas fará a intermediação de forma totalmente legal, formal e blindada encaminhado cada problema para o respectivo profissional liberal / instituição para a prestação de serviço para a solução.
+
+4. A quarta tela referente ao quarto estágio do Stepper do qual se trata do pagamento(checkout) que a empresa em crise fará para o aplicativo via API real do mercado pago com renderizações de informações referentes ao recibo / comprovante de pagamento e também com a apresentação do protocolo de pedido da contratação, informações tais que só serão emitidas durante a confirmação bem sucedida do pagamento através do webhook real do mercado pago. 
+
+ - Você deve criar o botão "GESTÃO DE CRISE E ORDENS DE SERVIÇO" No topo do APP que fique abaixo do Stepper para que ao clicar seja renderizado uma tela de Gestão de Crise (incluindo visão geral dos protocolos abertos da empresa em crise e status de regularização e painel de acompanhamento executivo do progresso de regularização e status das Ordens de Serviço da empresa em crise).
+ 
+---------------------------------------------------------------------------------------------------------
+ETAPA 4: ARQUIVO DE UNIFICAÇÃO DA ARQUITETURA MODULAR E CRIAÇÃO DE ARQUIVOS PARA UNIFICAÇÃO DE DEPENDENCIA E CONFIGURAÇÕES DO PROJETO.
+
+ - Geração dos códigos fontes para os seguintes arquivos unificando toda a arquitetura modular:
+lib/main.dart
+pubspec.yaml (com dependências completas necessárias).
+AndroidManifest.xml (com permissões necessárias e definições necessárias).

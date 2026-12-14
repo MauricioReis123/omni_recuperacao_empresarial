@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>OMNI Reestruturação</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>br.com.omni.recuperacao</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>omni_recuperacao_empresarial</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(FLUTTER_BUILD_NAME)</string>
+	<key>CFBundleSignature</key>
+	<string>????</string>
+	<key>CFBundleVersion</key>
+	<string>$(FLUTTER_BUILD_NUMBER)</string>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Autenticação biométrica para proteção de dossiês, aceites e ordens de serviço.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Necessário para conversação por voz ao vivo com o Assistente de Ajuda OMNI.</string>
+	<key>NSCameraUsageDescription</key>
+	<string>Necessário para anexar documentos e comprovantes do caso.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Necessário para selecionar anexos no dossiê empresarial ou pessoal.</string>
+	<key>NSBluetoothAlwaysUsageDescription</key>
+	<string>Necessário para conexão e impressão com periféricos Bluetooth homologados.</string>
+	<key>NSBluetoothPeripheralUsageDescription</key>
+	<string>Necessário para parear com impressoras térmicas e leitores Bluetooth.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Necessário para descobrir e enviar trabalhos para impressoras TCP/Wi-Fi na rede local.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Necessário para descoberta de dispositivos locais e auditoria segura de aceites.</string>
+	<key>NSSpeechRecognitionUsageDescription</key>
+	<string>Necessário para comandos e alertas em viva-voz com o Assistente OMNI.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>fetch</string>
+		<string>remote-notification</string>
+	</array>
+	<key>UIApplicationSupportsIndirectInputEvents</key>
+	<true/>
+</dict>
+</plist>
